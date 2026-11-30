@@ -9,7 +9,7 @@ Android app · web dashboard · admin console · Firebase backend</p>
 <p align="center">
   <a href="https://github.com/Kedar7412/dentalynx-android/releases/latest/download/dentalynx.apk">⬇️ Download the Android app</a> ·
   <a href="https://www.dentalynx.online">🌐 dentalynx.online</a>
-  <!-- · <a href="[DEMO_VIDEO_URL]">▶️ 2-minute demo</a> -->
+  · <a href="#demo">▶️ 2-minute demo</a>
 </p>
 
 > This repository hosts the app's installer and a public overview of how DENTALYNX is built.
@@ -33,14 +33,35 @@ I'm a dentist (BDS, Maharashtra State Dental Council). Small clinics in India st
 and the software that exists is built for large chains. DENTALYNX is the tool I wanted in my own clinic. It's fast at the
 chair, it works offline, and it handles recalls and reminders on WhatsApp, which is how Indian patients actually communicate.
 
-<!-- ## Screenshots (add images to screenshots/ then uncomment)
+## Demo
 
-| Dashboard | Patient chart | Treatment plan | Finance |
-|---|---|---|---|
-| ![](screenshots/dashboard.png) | ![](screenshots/patient.png) | ![](screenshots/treatment.png) | ![](screenshots/finance.png) |
+<!-- TODO(kedar): replace [DEMO_VIDEO_URL] with the YouTube/Loom link and add screenshots/demo-thumbnail.png (1280x720 frame from the video). -->
+<p align="center">
+  <a href="[DEMO_VIDEO_URL]">
+    <img src="screenshots/demo-thumbnail.png" alt="Watch the 2-minute DENTALYNX demo" width="640" />
+  </a>
+  <br/><sub>2 minutes: book an appointment, chart a tooth, plan treatment, take payment, send a WhatsApp reminder.</sub>
+</p>
 
-Use demo data only. Never show real patient names, phone numbers or photos.
--->
+## Screenshots
+
+<!-- TODO(kedar): add the images below to screenshots/. Phone shots are portrait (1080x2400 or similar), shown at 200px wide. -->
+
+**Android app**
+
+| Dashboard | Patient chart | Tooth photo gallery | Treatment plan |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/dashboard.png" alt="Clinic dashboard" width="200" /> | <img src="screenshots/patient.png" alt="Patient chart" width="200" /> | <img src="screenshots/tooth-gallery.png" alt="Per-tooth photo gallery" width="200" /> | <img src="screenshots/treatment.png" alt="Treatment plan" width="200" /> |
+| **Appointments** | **Finance** | **WhatsApp inbox** | **Kiosk mode** |
+| <img src="screenshots/appointments.png" alt="Appointments" width="200" /> | <img src="screenshots/finance.png" alt="Finance charts" width="200" /> | <img src="screenshots/whatsapp-inbox.png" alt="Shared WhatsApp inbox" width="200" /> | <img src="screenshots/kiosk.png" alt="Patient self check-in kiosk" width="200" /> |
+
+**Web dashboard**
+
+<p align="center">
+  <img src="screenshots/web-dashboard.png" alt="Clinic web dashboard" width="800" />
+</p>
+
+<sub>All screenshots use a demo clinic with made-up patients. No real patient data is shown.</sub>
 
 ## What it does
 
