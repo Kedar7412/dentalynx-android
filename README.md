@@ -129,8 +129,27 @@ the security model and the review.
 **Tooling:** Jest, Testing Library, ESLint, Prettier, Husky, GitHub Actions, EAS Build
 
 ## Roadmap
+
+**Platforms & distribution**
 - [ ] iOS build
-<!-- - [ ] add your next 2–3 planned features -->
+- [ ] Google Play Store listing, so clinics no longer need to sideload the APK
+- [ ] Chair-side features such as treatment plans and the photo gallery on the web dashboard
+
+**At the chair**
+- [ ] Interactive tooth chart (odontogram) linked to treatment plans and the per-tooth gallery
+- [ ] Intraoral camera capture straight into the patient's tooth gallery
+
+**Patients**
+- [ ] Online appointment booking from a link or WhatsApp
+- [ ] Marathi interface, alongside English and Hindi
+
+**Running the clinic**
+- [ ] GST-compliant invoices and receipts
+- [ ] Multi-branch support for owners with more than one clinic
+- [ ] Low-stock alerts for inventory
+
+**Compliance**
+- [ ] ABDM / ABHA integration with India's digital health records
 
 ## About me
 
